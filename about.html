@@ -1,0 +1,73 @@
+about_html = f"""
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Bubble</title>
+  <meta name="description" content="About Bubble and our mission." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  {nav_html}
+
+  <header class="hero" style="padding-top:56px;">
+    <div class="container hero-grid">
+      <div class="reveal">
+        <span class="pill">Our Story</span>
+        <h1>Built for everyday voices.</h1>
+        <p class="lead">Bubble is designed to remove friction from communication—simple buttons, clear audio, and a calm experience for users and caregivers.</p>
+        <div class="mini-stats">
+          <div class="stat">Designed in Australia</div>
+          <div class="stat">Child‑friendly</div>
+          <div class="stat">Therapy‑ready</div>
+        </div>
+      </div>
+      <div class="device reveal delay-1">
+        <div class="device-screen" style="min-height:260px;">
+          <div class="chip">I feel happy</div>
+          <div class="chip">I feel sad</div>
+          <div class="chip">I need help</div>
+          <div class="chip">Let’s play</div>
+          <div class="chip">More please</div>
+          <div class="chip">All done</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="soft">
+    <div class="container">
+      <div class="grid-3">
+        <article class="card reveal"><h3>Mission</h3><p>Help people communicate needs and feelings quickly, with dignity and comfort.</p></article>
+        <article class="card reveal delay-1"><h3>Design</h3><p>Minimal, approachable, and easy to learn in minutes—no app required.</p></article>
+        <article class="card reveal delay-2"><h3>Impact</h3><p>Supports home routines, classrooms, therapy sessions, and care settings.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <div>
+          <h2 class="section-title">Why it matters</h2>
+          <p class="section-sub">Communication should never feel hard.</p>
+        </div>
+      </div>
+      <div class="card reveal" style="font-size:1.05rem;">
+        Bubble gives a consistent way to express everyday needs. It reduces frustration, supports independence, and helps families and teachers build calmer routines.
+      </div>
+    </div>
+  </section>
+
+  {footer_html}
+
+  <script src="script.js"></script>
+</body>
+</html>
+"""
+(base/"about.html").write_text(about_html.strip(), encoding="utf-8")
+len(about_html)

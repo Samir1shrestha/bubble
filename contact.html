@@ -1,0 +1,61 @@
+contact_html = f"""
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Bubble</title>
+  <meta name="description" content="Contact Bubble support." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  {nav_html}
+
+  <header class="hero" style="padding-top:56px;">
+    <div class="container">
+      <div class="reveal">
+        <span class="pill">Contact</span>
+        <h1>We’re here to help.</h1>
+        <p class="lead">Send us a message and we’ll get back to you as soon as possible.</p>
+      </div>
+    </div>
+  </header>
+
+  <section class="soft">
+    <div class="container" style="display:grid; grid-template-columns:1.1fr .9fr; gap:14px; align-items:start;">
+      <form class="card reveal" onsubmit="event.preventDefault(); alert('Form placeholder — connect to email/CRM later.');">
+        <label style="display:grid; gap:6px; margin-bottom:10px;">
+          <span>Name</span>
+          <input required placeholder="Your name" style="padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:#0B0D10; color:var(--text);" />
+        </label>
+        <label style="display:grid; gap:6px; margin-bottom:10px;">
+          <span>Email</span>
+          <input required type="email" placeholder="you@example.com" style="padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:#0B0D10; color:var(--text);" />
+        </label>
+        <label style="display:grid; gap:6px; margin-bottom:12px;">
+          <span>Message</span>
+          <textarea required rows="5" placeholder="How can we help?" style="padding:12px; border-radius:12px; border:1px solid rgba(255,255,255,.12); background:#0B0D10; color:var(--text);"></textarea>
+        </label>
+        <button class="btn btn-primary" style="width:100%;">Send message</button>
+      </form>
+
+      <div class="card reveal delay-1">
+        <h3 style="margin-top:0;">Support info</h3>
+        <p style="color:var(--muted)">Email: support@bubble.com (placeholder)<br/>Phone: +61 4xx xxx xxx (placeholder)</p>
+        <hr style="border-color:rgba(255,255,255,.08); margin:12px 0;">
+        <p style="color:var(--muted)">Hours: Mon–Fri, 9am–5pm AEST (placeholder)</p>
+      </div>
+    </div>
+  </section>
+
+  {footer_html}
+
+  <script src="script.js"></script>
+</body>
+</html>
+"""
+(base/"contact.html").write_text(contact_html.strip(), encoding="utf-8")
+len(contact_html)
